@@ -1,0 +1,19 @@
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+激活 Python 虚拟环境
+.\.venv\Scripts\Activate.ps1
+
+
+
+mkdocs serve
+
+
+mkdocs build
+
+git add .
+git commit -m "更新知识库文章"
+git push origin main
+
+
+mkdocs gh-deploy
